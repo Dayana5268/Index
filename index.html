@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Chic Page</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Montserrat:wght@300;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --purple: #6a4c93;
+      --lilac: #b185db;
+      --nude: #f2e1d9;
+      --beige: #f6f1eb;
+      --white: #ffffff;
+    }
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+      background-color: var(--beige);
+      color: var(--purple);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(90deg, var(--purple), var(--lilac));
+      color: var(--white);
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+    }
+    main {
+      padding: 2rem;
+      display: grid;
+      gap: 2rem;
+    }
+    section {
+      background-color: var(--white);
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+    h2 {
+      font-family: 'Playfair Display', serif;
+      margin-top: 0;
+    }
+    .likes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .like-item {
+      flex: 1 1 200px;
+      background-color: var(--nude);
+      padding: 1rem;
+      border-radius: 8px;
+      text-align: center;
+      font-size: 1.1rem;
+    }
+    video {
+      width: 100%;
+      max-height: 600px;
+      border: 3px solid var(--lilac);
+      border-radius: 10px;
+    }
+    .quote {
+      font-style: italic;
+      color: var(--purple);
+      text-align: center;
+      font-size: 1.2rem;
+      padding: 1rem;
+      background-color: var(--nude);
+      border-radius: 10px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+    }
+    .gallery .placeholder {
+      width: 100%;
+      padding-top: 70%;
+      background-color: var(--nude);
+      border: 2px dashed var(--lilac);
+      border-radius: 10px;
+    }
+    .recipes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .recipe-card {
+      flex: 1 1 200px;
+      background-color: var(--nude);
+      border-radius: 8px;
+      padding: 1rem;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      text-decoration: none;
+      color: var(--purple);
+      transition: transform 0.2s ease;
+    }
+    .recipe-card:hover {
+      transform: scale(1.03);
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: var(--lilac);
+      color: var(--white);
+      margin-top: 2rem;
+    }
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Chic Space</h1>
+    <p> I share what inspires me</p>
+  </header>
+  <main>
+    <section>
+      <h2>Daily Motivation</h2>
+      <p class="quote">"I like to build from love and empathy."</p>
+    </section>
+    <section aria-labelledby="likes-title">
+      <h2 id="likes-title">Things I Love</h2>
+      <div class="likes">
+        <div class="like-item" role="img" aria-label="Cooking">🍳 Cooking</div>
+        <div class="like-item" role="img" aria-label="Iced coffee">🧋 Iced coffee</div>
+        <div class="like-item" role="img" aria-label="Romantic books">📖 Romantic books</div>
+      </div>
+    </section>
+    <section aria-labelledby="video-title">
+      <h2 id="video-title">Meet Me</h2>
+      <p>In this video I introduce myself and share what you'll find on this site.</p>
+      <video controls>
+        <source src="assets/author-intro.mp4" type="video/mp4" />
+        Your browser does not support the video element.
+      </video>
+    </section>
+    <section aria-labelledby="gallery-title">
+      <h2 id="gallery-title">Gallery</h2>
+      <div class="gallery">
+        <div class="placeholder"></div>
+        <div class="placeholder"></div>
+        <div class="placeholder"></div>
+      </div>
+    </section>
+    <section aria-labelledby="recipes-title">
+      <h2 id="recipes-title">Recipes</h2>
+      <div class="recipes">
+        <a href="recipes/pasta.html" class="recipe-card">🍝 Pasta with Creamy Sauce & Breaded Chicken</a>
+        <a href="recipes/vanilla-cake.html" class="recipe-card">🎂 Vanilla Cake</a>
+        <a href="recipes/carrot-cake.html" class="recipe-card">🥕 Carrot Cake</a>
+        <a href="recipes/chocolate-cake.html" class="recipe-card">🍫 Chocolate Cake</a>
+        <a href="recipes/bread.html" class="recipe-card">🍞 Bread</a>
+        <a href="recipes/muffins.html" class="recipe-card">🧁 Muffins</a>
+        <a href="recipes/cassava-bread.html" class="recipe-card">🌿 Cassava Bread (Pan de Yucas)</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>© 2025 My Chic Page | Made with 💜</p>
+  </footer>
+</body>
+</html>
+
